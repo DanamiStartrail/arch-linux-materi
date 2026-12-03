@@ -1,0 +1,12 @@
+# Salin sebagai ~/.config/.gitignore
+# Daftar putih: semua diabaikan kecuali yang diizinkan di bawah.
+/*
+!/.gitignore
+!/hypr/
+!/waybar/
+!/rofi/
+!/kitty/
+!/zed/
+/zed/*
+!/zed/settings.json
+!/zed/keymap.json

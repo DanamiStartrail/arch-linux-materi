@@ -1,0 +1,53 @@
+configuration {
+    modi: "drun,run";
+    show-icons: false;
+    drun-display-format: "{name}";
+    display-drun: "Apps";
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+* {
+    bg: #1e1e2e;
+    bg-alt: #313244;
+    fg: #cdd6f4;
+    accent: #b4befe;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 520px;
+    background-color: @bg;
+    border: 2px;
+    border-color: @accent;
+}
+
+mainbox {
+    padding: 12px;
+    spacing: 8px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    padding: 8px;
+    spacing: 8px;
+    background-color: @bg-alt;
+    children: [ prompt, entry ];
+}
+
+prompt { text-color: @accent; }
+
+listview {
+    lines: 8;
+    columns: 1;
+    scrollbar: false;
+}
+
+element { padding: 6px 8px; }
+
+element selected.normal {
+    background-color: @bg-alt;
+    text-color: @accent;
+}

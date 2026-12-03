@@ -1,0 +1,17 @@
+[
+  {
+    "context": "VimControl && !menu && vim_mode != insert",
+    "bindings": {
+      "space space": "file_finder::Toggle",
+      "space /": "pane::DeploySearch",
+      "space e": "project_panel::ToggleFocus",
+      "space g s": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "VimControl && vim_mode == insert",
+    "bindings": {
+      "j k": "vim::NormalBefore"
+    }
+  }
+]

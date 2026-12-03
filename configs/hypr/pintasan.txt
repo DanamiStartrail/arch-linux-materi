@@ -1,0 +1,19 @@
+Super + Return        Terminal (kitty)
+Super + D             Peluncur aplikasi (rofi)
+Super + H             Daftar pintasan ini
+Super + L             Kunci layar
+Super + M             Tampil/sembunyi Waybar
+Super + Q             Tutup jendela
+Super + F             Layar penuh
+Super + V             Mengambang / tidak
+Super + 1..9          Pindah workspace (9 = btop)
+Super + Shift + 1..9  Pindahkan jendela ke workspace
+Super + Panah         Pindah fokus
+Super + Klik kiri     Geser jendela
+Super + Klik kanan    Ubah ukuran jendela
+Super + W             Pilih wallpaper
+Super + Shift + W     Pilih animasi pergantian wallpaper
+Super + Ctrl + W      Wallpaper acak
+Super + Alt + W       Pilih animasi saat login
+Super + Shift + E     Keluar dari Hyprland
+Print                 Screenshot area ke clipboard

@@ -1,0 +1,46 @@
+* {
+    bg: #1e1e2ed9;
+    bg-alt: #313244b3;
+    fg: #cdd6f4;
+    accent: #b4befe;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 760px;
+    background-color: @bg;
+    border: 2px;
+    border-color: @accent;
+}
+
+mainbox {
+    padding: 16px;
+    spacing: 10px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    padding: 8px;
+    spacing: 8px;
+    background-color: @bg-alt;
+    children: [ prompt, entry ];
+}
+
+prompt { text-color: @accent; }
+
+listview {
+    lines: 20;
+    columns: 1;
+    scrollbar: false;
+    fixed-height: true;
+}
+
+element { padding: 6px 10px; }
+
+element selected.normal {
+    background-color: @bg-alt;
+    text-color: @accent;
+}

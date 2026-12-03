@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Menambah satu baris ke daftar pintasan (Super + H), menolak duplikat.
+FILE="$HOME/.config/hypr/pintasan.txt"
+[ $# -eq 2 ] || { echo 'Pakai: tambah-pintasan "Super + X" "Deskripsi"'; exit 1; }
+[ ${#1} -le 20 ] || { echo "Nama pintasan terlalu panjang (maks 20 karakter), edit manual."; exit 1; }
+if cut -c1-22 "$FILE" | sed 's/ *$//' | grep -qxF "$1"; then
+  echo "Sudah ada: $1"
+  exit 1
+fi
+printf '%-22s%s\n' "$1" "$2" >> "$FILE"
+echo "Ditambahkan: $1 -> $2"
